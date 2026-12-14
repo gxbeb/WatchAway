@@ -37,3 +37,9 @@ Core Bluetooth scans stop when the chosen watch responds. If a unique system Blu
 ## Development
 
 Run `bash test.sh` while the Mac is unlocked to test signal handling, recovery and the countdown with simulated readings. The tests do not issue a lock. The app bundle version and privacy descriptions are in Info.plist. See [release notes](RELEASE.md).
+
+## Inspiration
+
+WatchAway was inspired by [*Why Police Can't Unlock Your MacBook* by TheFreshFanatic](https://www.youtube.com/watch?v=7JmtGWjMj28&t=85s). The section about an open, signed-in laptop raised a simple question. What if your Mac could lock itself when you walked away wearing your Apple Watch?
+
+WatchAway requests a screen lock. Your session stays open, so keep your usual security settings enabled.
