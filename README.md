@@ -40,6 +40,6 @@ Run `bash test.sh` while the Mac is unlocked to test signal handling, recovery a
 
 ## Inspiration
 
-WatchAway was inspired by [*Why Police Can't Unlock Your MacBook* by TheFreshFanatic](https://www.youtube.com/watch?v=7JmtGWjMj28&t=85s). The section about an open, signed-in laptop raised a simple question. What if your Mac could lock itself when you walked away wearing your Apple Watch?
+WatchAway was inspired by [*Why Police Can't Unlock Your MacBook* by TheFreshFanatic](https://www.youtube.com/watch?v=7JmtGWjMj28&t=85s). The section about an open, signed-in laptop raised a simple question. What if your Mac could lock itself when you walked away--or got taken from you?
 
 WatchAway requests a screen lock. Your session stays open, so keep your usual security settings enabled.
