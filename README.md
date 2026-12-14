@@ -1,6 +1,6 @@
 # WatchAway
 
-A macOS menu bar app that locks your Mac when you walk away wearing your Apple Watch. Choose your watch, preview its Bluetooth signal, and tune the distance and delay to your desk. No watch app, account, or server is required.
+A lightweight and offline macOS menu bar app that locks your Mac when you walk away wearing your Apple Watch. Choose your watch, preview its Bluetooth signal, and tune the distance and delay to your desk. No watch app, account, or server is required.
 
 ## Build and install
 
